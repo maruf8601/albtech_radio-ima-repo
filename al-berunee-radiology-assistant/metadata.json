@@ -1,0 +1,5 @@
+{
+  "name": "Al Berunee Radiology Assistant",
+  "description": "A professional ultrasound reporting tool that automatically generates structured medical reports based on keywords and measurements.",
+  "requestFramePermissions": []
+}
